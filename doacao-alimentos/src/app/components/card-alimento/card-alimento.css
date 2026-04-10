@@ -1,0 +1,33 @@
+.card {
+  background-color: #3a8a3a;
+  border-radius: 12px;
+  padding: 12px;
+  text-align: center;
+  color: white;
+  width: 140px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.card h3 {
+  font-size: 14px;
+  margin: 8px 0 4px;
+}
+
+.card .preco {
+  font-size: 13px;
+  margin: 0 0 8px;
+}
+
+.card button {
+  background-color: #1a4d1a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 16px;
+  cursor: pointer;
+  font-size: 13px;
+}
